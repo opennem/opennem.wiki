@@ -17,6 +17,17 @@ Provides
 * Hosting of production and database server
 * S3 for static hosts
 
+
+## Slack
+
+https://opennem.slack.com
+
+Provides
+
+* Internal chat + collab
+* Monitoring logs at high level and profiling logs as webhooks
+* @TODO OpenNEM slack app for facility approvals and updates, summaries
+
 ## Cloudflare
 
 Provides
