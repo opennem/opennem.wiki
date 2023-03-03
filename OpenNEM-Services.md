@@ -22,6 +22,7 @@ Provides
 Provides
 
 * Cloudflare Pages for front-end builds
+* Photo hosting for facility page images, charts in daily summaries etc.
 * TODO: DNS Hosting and domain registration
 
 ## Sentry
