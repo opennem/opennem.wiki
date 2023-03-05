@@ -61,3 +61,10 @@ Provides
 
 * Status page at status.opennem.org.au
 * Hooks up to pingdom and internal monitoring tools
+
+## Google
+
+Provides
+
+* Analytics on Frontend 
+* Search console 
