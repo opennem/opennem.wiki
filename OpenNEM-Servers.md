@@ -4,9 +4,9 @@ Tailnet servers
 
 ## OpenNEM 2
 
-Tailnet host: `opennem2`
-Role: Production docker host
-Hosted: AWS Sydney
+* Tailnet host: `opennem2`
+* Role: Production docker host
+* Hosted: AWS Sydney
 
 Provides:
 
@@ -18,9 +18,9 @@ Provides:
 
 ## OpenNEM 3
 
-Tailnet host: `opennem3`
-Role: Production database
-Hosted: AWS Sydney
+* Tailnet host: `opennem3`
+* Role: Production database
+* Hosted: AWS Sydney
 
 Provides:
 
@@ -31,9 +31,9 @@ Provides:
 
 ## OpenNEM 4
 
-Tailnet host: `opennem4`
-Role: Development environment
-Hosted: Hetzner
+* Tailnet host: `opennem4`
+* Role: Development environment
+* Hosted: Hetzner
 
 Provides:
 
@@ -45,9 +45,9 @@ Provides:
 
 ## OpenNEM 5
 
-Tailnet host: `opennem4`
-Role: Staging environment
-Hosted: Hetzner
+* Tailnet host: `opennem4`
+* Role: Staging environment
+* Hosted: Hetzner
 
 _largest server of all used for CPU tasks_
 
