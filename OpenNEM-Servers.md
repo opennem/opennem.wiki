@@ -2,10 +2,10 @@ Described OpenNEM servers
 
 Tailnet servers 
 
-## Opennem2
+## OpenNEM 2
 
-Production docker host
-
+Tailnet host: `opennem2`
+Role: Production docker host
 Hosted: AWS Sydney
 
 Provides:
@@ -16,10 +16,10 @@ Provides:
 
 **NOTE** will be deprecated for Fargate with `infraV2`
 
-## Opennem3
+## OpenNEM 3
 
-Production database
-
+Tailnet host: `opennem3`
+Role: Production database
 Hosted: AWS Sydney
 
 Provides:
@@ -29,10 +29,10 @@ Provides:
  * Firewalled to all only available via tailnet or AWS VPC `oninet` 
 
 
-## Opennem4
+## OpenNEM 4
 
-Development environment
-
+Tailnet host: `opennem4`
+Role: Development environment
 Hosted: Hetzner
 
 Provides:
@@ -43,10 +43,10 @@ Provides:
  * `postgres` running on default port with `opennem_dev` database
 
 
-## Opennem4
+## OpenNEM 5
 
-Staging environment
-
+Tailnet host: `opennem4`
+Role: Staging environment
 Hosted: Hetzner
 
 _largest server of all used for CPU tasks_
