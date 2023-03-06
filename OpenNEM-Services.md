@@ -18,6 +18,14 @@ Provides
 * S3 for static hosts
 
 
+## Google
+
+Provides
+
+* Identity provider via Workspaces and `opennem.org.au` email
+* Analytics on Frontend 
+* Search console 
+
 ## Slack
 
 https://opennem.slack.com
@@ -61,10 +69,3 @@ Provides
 
 * Status page at status.opennem.org.au
 * Hooks up to pingdom and internal monitoring tools
-
-## Google
-
-Provides
-
-* Analytics on Frontend 
-* Search console 
