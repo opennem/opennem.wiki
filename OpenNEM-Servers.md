@@ -5,20 +5,23 @@ Tailnet servers
 ## OpenNEM 2
 
 * Tailnet host: `opennem2`
+* Login user: `ubuntu`
 * Role: Production docker host
 * Hosted: AWS Sydney
 
 Provides:
 
- * `ssh` (port 22)
- * Production docker host on default port on tailnet only
- * Firewalled to all but `http` and https`
+* `ssh` (port 22)
+* Login user: `ubuntu`
+* Production docker host on default port on tailnet only
+* Firewalled to all but `http` and https`
 
 **NOTE** will be deprecated for Fargate with `infraV2`
 
 ## OpenNEM 3
 
 * Tailnet host: `opennem3`
+* Login user: `ubuntu`
 * Role: Production database
 * Hosted: AWS Sydney
 
@@ -32,6 +35,7 @@ Provides:
 ## OpenNEM 4
 
 * Tailnet host: `opennem4`
+* Login user: `root`
 * Role: Development environment
 * Hosted: Hetzner
 
@@ -46,6 +50,7 @@ Provides:
 ## OpenNEM 5
 
 * Tailnet host: `opennem4`
+* Login user: `ubuntu`
 * Role: Staging environment
 * Hosted: Hetzner
 
