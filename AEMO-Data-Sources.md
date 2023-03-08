@@ -1,10 +1,10 @@
 ## Introduction
 
-This document describes data sourced from AEMO and how it is applied to OpenNEM. AEMO publish data on [nemweb.com.au](http://nemweb.com.au/Reports/]
+This document describes data sourced from AEMO and how it is applied to OpenNEM. AEMO publish data on [nemweb.com.au](http://nemweb.com.au/Reports/)
 
 All AEMO NEM datetetimes are in UTC+10 offset
 
-AEMO defined date formats are parsed in [`opennem.utils.dates` with the `optimized_date_parser` method](https://github.com/opennem/opennem/blob/master/opennem/utils/dates.py#L43)
+AEMO-defined date formats are parsed in [`opennem.utils.dates` with the `optimized_date_parser` method](https://github.com/opennem/opennem/blob/master/opennem/utils/dates.py#L43)
 
 Each of these files are crawled in `opennem.crawlers.nem` and processed in [`opennem.controllers.nem`](https://github.com/opennem/opennem/blob/master/opennem/controllers/nem.py)
 
@@ -12,7 +12,7 @@ Each of these files are crawled in `opennem.crawlers.nem` and processed in [`ope
 
 Data source for OpenNEM
 
- * Per-intrval generation data for all facilities from `DISPATCH_UNIT_SCADA`
+ * Per-interval generation data for all facilities from `DISPATCH_UNIT_SCADA`
  * Overnight non-scheduled generation from `METER_DATA_GEN_DUID`
 
 ## Power Generation Data
