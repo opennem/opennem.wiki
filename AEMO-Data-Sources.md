@@ -18,7 +18,7 @@ Contains a single record for each `DUID` (facility) in the NEM - approximately `
 
 `DISPATCH_UNIT_SCADA` table
 
-| *Field Name* | *Data Type* | *Example Value* | *Notes* |
+| Field Name | Data Type | Example Value | Notes |
 |:--|:--|:--|:--|
 |`SETTLEMENTDATE` | `datetime without time zone` | `8/3/2023  11:15:00 am` | This is not a standard date format | 
 |`DUID` | `str` | `BARCSF1` |  | 
@@ -43,9 +43,13 @@ Contains a record for every facility for every interval for an entire day. `288`
 
 Files contain a single table, `METER_DATA_GEN_DUID` 
 
-| *Field Name* | *Data Type* | *Example Value* | *Notes* |
+| Field Name | Data Type | Example Value | Notes |
 |:--|:--|:--|:--|
 | `INTERVAL_DATETIME` | `datetime without time zone` | `7/3/2023  4:05:00 am` | |
 |`DUID` | `str` | `BARCSF1` |  | 
 |`MWH_READING` | `float` | `7.199998` | In MWh |  |
 |`LASTCHANGED` | `datetime without time zone` | `7/3/2023  4:05:00 am` |  |  
+
+Overnight scheduled energy data is rendered in energy views on OpenNEM in `30d` or larger time period views
+
+<img width="1079" alt="image" src="https://user-images.githubusercontent.com/39009487/223596902-ba334f6e-f5e6-4cc2-874c-6d1f84b38aa4.png">
