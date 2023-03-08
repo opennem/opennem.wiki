@@ -58,7 +58,7 @@ Files contain a single table, `METER_DATA_GEN_DUID` which contains recorded actu
 |:--|:--|:--|:--|
 | `INTERVAL_DATETIME` | `datetime without time zone` | `7/3/2023  4:05:00 am` | Not a standard date format - double space intentional |
 |`DUID` | `str` | `BARCSF1` |  | 
-|`MWH_READING` | `float` | `7.199998` | In MW | Field name unit does not match actual value |
+|`MWH_READING` | `float` | `7.199998` | In MW  (Field name unit does not match actual value) |
 |`LASTCHANGED` | `datetime without time zone` | `7/3/2023  4:05:00 am` |  |  
 
 Overnight scheduled energy data is rendered in energy views on OpenNEM in `30d` or larger time period views
