@@ -22,7 +22,7 @@ Contains a single record for each `DUID` (facility) in the NEM - approximately `
 
 | Field Name | Data Type | Example Value | Notes |
 |:--|:--|:--|:--|
-|`SETTLEMENTDATE` | `datetime without time zone` | `8/3/2023  11:15:00 am` | This is not a standard date format | 
+|`SETTLEMENTDATE` | `datetime without time zone` | `8/3/2023  11:15:00 am` | Not a standard date format - double space intentional | 
 |`DUID` | `str` | `BARCSF1` |  | 
 |`SCADAVALUE` | `float` | `3.2` | In MW |  
 
@@ -31,7 +31,7 @@ Power data is rendered on OpenNEM in the OpenNEM frontend in the power series st
 <img width="1083" alt="image" src="https://user-images.githubusercontent.com/39009487/223595763-10a71335-a339-4e6e-8537-671ec6063d96.png">
 
 
-## Overnight Power and Energy Data 
+## Overnight Power Data 
 
 Crawl frequency: Overnight from 4am at `UTC+10`
 
@@ -47,9 +47,9 @@ Files contain a single table, `METER_DATA_GEN_DUID` which contains recorded actu
 
 | Field Name | Data Type | Example Value | Notes |
 |:--|:--|:--|:--|
-| `INTERVAL_DATETIME` | `datetime without time zone` | `7/3/2023  4:05:00 am` | |
+| `INTERVAL_DATETIME` | `datetime without time zone` | `7/3/2023  4:05:00 am` | Not a standard date format - double space intentional |
 |`DUID` | `str` | `BARCSF1` |  | 
-|`MWH_READING` | `float` | `7.199998` | In MWh |  |
+|`MWH_READING` | `float` | `7.199998` | In MW | Field name unit does not match actual value |
 |`LASTCHANGED` | `datetime without time zone` | `7/3/2023  4:05:00 am` |  |  
 
 Overnight scheduled energy data is rendered in energy views on OpenNEM in `30d` or larger time period views
