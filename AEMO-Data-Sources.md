@@ -43,7 +43,7 @@ https://www.nemweb.com.au/Reports/CURRENT/Next_Day_Actual_Gen/
 
 Contains a record for every facility for every interval for an entire day. `288` intervals per day, approximately `427` facilities meaning approximately 122k records.
 
-Files contain a single table, `METER_DATA_GEN_DUID` 
+Files contain a single table, `METER_DATA_GEN_DUID` which contains recorded actual generation of non-scheduled units where SCADA data is available (missing `DUID` for an interval is assumed to be `0`)
 
 | Field Name | Data Type | Example Value | Notes |
 |:--|:--|:--|:--|
