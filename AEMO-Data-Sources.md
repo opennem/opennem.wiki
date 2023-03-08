@@ -4,6 +4,8 @@ All AEMO NEM datetetimes are in UTC+10 offset
 
 AEMO defined date formats are parsed in [`opennem.utils.dates` with the `optimized_date_parser` method](https://github.com/opennem/opennem/blob/master/opennem/utils/dates.py#L43)
 
+Each of these files are crawled in `opennem.crawlers.nem` and processed in [`opennem.controllers.nem`](https://github.com/opennem/opennem/blob/master/opennem/controllers/nem.py)
+
 ## Power Data
 
 Crawl frequency: Every 5 minutes
@@ -29,11 +31,11 @@ Power data is rendered on OpenNEM in the OpenNEM frontend in the power series st
 <img width="1083" alt="image" src="https://user-images.githubusercontent.com/39009487/223595763-10a71335-a339-4e6e-8537-671ec6063d96.png">
 
 
-## Overnight Power Data 
+## Overnight Power and Energy Data 
 
-Crawl frequency: Overnight from 4am at UTC+10
+Crawl frequency: Overnight from 4am at `UTC+10`
 
-Obtain for each day both scheduled and non-scheduled actual power values.
+Obtain for each day both scheduled and non-scheduled actual power and energy values.
 
 Data is obtained from:
 
