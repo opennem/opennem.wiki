@@ -28,3 +28,16 @@ Network data `trading_interval` networks have an offset some are at the start of
 OpenNEM convention is that `dispatch_interval` is the recorded measurement at the beginning of the interval
 
 Instantaneous data is recorded at that interval timestamp. 
+
+## WEM
+
+The WEM supplies electricity to the south-west of Western Australia via the South West Interconnected System (SWIS). A unique feature of the WEM is the Reserve Capacity Mechanism, which ensures that there is enough generation to meet demand at all times.
+
+It operates on the `UTC+08` fixed offset timezone.
+
+### WEM Intervals
+
+ * Power dispatch every `30 minutes`
+ * Price data every `30 minutes`
+
+Network data `trading_interval` signifies the _end_ of the period. `WEM` provides energy values per interval. 
