@@ -21,6 +21,7 @@ It is divided into the following state regions:
 ### NEM Intervals
 
  * Power dispatch intervals every `5 minutes`
+ * Dispatch price and trading intervals every `30 minutes`
 
 Network data `trading_interval` networks have an offset some are at the start of the interval, while others measure at the end
 
