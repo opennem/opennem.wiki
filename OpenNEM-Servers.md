@@ -1,6 +1,6 @@
 Described OpenNEM servers
 
-Tailnet servers 
+Tailnet servers - auth into [Tailscale](https://tailscale.com) using `opennem.org.au` Google Worksaces SSO
 
 NOTE: Server 1 (old dev) and 5 (old dev) removed
 
