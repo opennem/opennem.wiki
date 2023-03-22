@@ -2,6 +2,8 @@ Described OpenNEM servers
 
 Tailnet servers 
 
+NOTE: Server 1 (old dev) and 5 (old dev) removed
+
 ## OpenNEM 2
 
 * Tailnet host: `opennem2`
@@ -31,27 +33,11 @@ Provides:
  * Postgres production on port `15433` with production database at `opennem`
  * Firewalled to all only available via tailnet or AWS VPC `oninet` 
 
-
-## OpenNEM 4
-
-* Tailnet host: `opennem4`
-* Login user: `root`
-* Role: Development environment
-* Hosted: Hetzner
-
-Provides:
-
- * `ssh` (port 22)
- * Development docker host on default port on tailnet only
- * Firewalled to all but `http` and https`
- * `postgres` running on default port with `opennem_dev` database
-
-
 ## OpenNEM 5
 
-* Tailnet host: `opennem4`
+* Tailnet host: `opennem05`
 * Login user: `ubuntu`
-* Role: Staging environment
+* Role: Development environment
 * Hosted: Hetzner
 
 _largest server of all used for CPU tasks_
@@ -63,3 +49,18 @@ Provides:
  * Firewalled to all but `http` and https`
  * `postgres` running on default port with `opennem_staging` database
 
+
+## OpenNEM 6
+
+* Tailnet host: `opennem06`
+* Login user: `ubuntu`
+* Role: Staging Environment
+* Hosted: AWS Sydney
+* Specs: 128GB RAM, 4TB disk
+
+Provides:
+
+ * `ssh` (port 22)
+ * Postgres staging on port `15433` with staging database at `opennem` (replica of prod)
+ * Docker host for staging (DNS `*.staging.opennem.org.au` points here)
+ * Firewalled to all but `http` and https`
