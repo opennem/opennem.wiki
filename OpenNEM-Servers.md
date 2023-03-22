@@ -40,8 +40,6 @@ Provides:
 * Role: Development environment
 * Hosted: Hetzner
 
-_largest server of all used for CPU tasks_
-
 Provides:
 
  * `ssh` (port 22)
@@ -58,9 +56,11 @@ Provides:
 * Hosted: OVH Sydney
 * Specs: 128GB RAM, 4TB disk
 
+_largest server of all used for CPU tasks_
+
 Provides:
 
  * `ssh` (port 22)
  * Postgres staging on port `15433` with staging database at `opennem` (replica of prod)
  * Docker host for staging (DNS `*.staging.opennem.org.au` points here)
- * Firewalled to all but `http` and https`
+ * Firewalled to all but `http` and `https`
