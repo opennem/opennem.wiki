@@ -40,9 +40,17 @@ Provides
 
 Provides
 
-* Cloudflare Pages for front-end builds
+* Cloudflare Pages for front-end branch builds
 * Photo hosting for facility page images, charts in daily summaries etc.
 * TODO: DNS Hosting and domain registration
+
+## Auth0
+
+https://auth0.com
+
+Provides
+
+ * User auth for API and FE
 
 ## Sentry
 
