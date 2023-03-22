@@ -22,7 +22,7 @@ Provides:
 
 ## OpenNEM 3
 
-* Tailnet host: `opennem3`
+* Tailnet host: `opennem03`
 * Login user: `ubuntu`
 * Role: Production database
 * Hosted: AWS Sydney
