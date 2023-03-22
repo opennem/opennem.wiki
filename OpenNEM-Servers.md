@@ -55,7 +55,7 @@ Provides:
 * Tailnet host: `opennem06`
 * Login user: `ubuntu`
 * Role: Staging Environment
-* Hosted: AWS Sydney
+* Hosted: OVH Sydney
 * Specs: 128GB RAM, 4TB disk
 
 Provides:
