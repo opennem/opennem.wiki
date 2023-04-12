@@ -1,5 +1,7 @@
 In the settings schema there are a number of backend feature flags set by environment variables.
 
+The flags can be found in [`settings_schema.py`](https://github.com/opennem/opennem/blob/master/opennem/settings_schema.py#L142)
+
 The environment variable is just the uppercase form of each variable
 
 ## Run Crawlers
