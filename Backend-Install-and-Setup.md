@@ -1,3 +1,4 @@
+This setup will allow you to run the application locally and a also local version of the database.
 
 ## Requirements
 
