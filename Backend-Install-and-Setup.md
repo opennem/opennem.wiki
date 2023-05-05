@@ -18,6 +18,7 @@ $ docker-compose up -d
 With poetry:
 
 ```sh
+$ pyenv local
 $ poetry install
 $ poetry shell
 $ alembic upgrade head
