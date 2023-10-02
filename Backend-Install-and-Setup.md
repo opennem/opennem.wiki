@@ -25,16 +25,6 @@ $ alembic upgrade head
 $ ./scripts/init.py
 ```
 
-With pip + venv:
-
-```sh
-$ python -m venv .venv
-$ pip install -r requirements.txt
-$ source .venv/bin/activate
-$ alembic upgrade head
-$ ./scripts/init.py
-```
-
 ## Initialization
 
 The init script will setup all facilities from the latest `stations.json` file - crawl the last 7 days of data and run all the aggregate methods required for output.
